@@ -1,0 +1,2 @@
+[console_scripts]
+hello-utils = hello_utils.main:main

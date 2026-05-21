@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: hello-utils
+Version: 0.1.0
+Summary: Python Hello World + 基本的なユーティリティ
+License: MIT
+Requires-Python: >=3.10
