@@ -4,10 +4,10 @@ from hello_utils.string_utils import reverse_string, count_vowels, to_snake_case
 from hello_utils.math_utils import factorial, is_prime, fibonacci
 from hello_utils.datetime_utils import now_jst, format_date_jp, days_until
 
-
+# Main
 def main() -> None:
     print("=" * 50)
-    print("  Hello, World! 🌍")
+    print("  Hello!!, World! 🌍")
     print("  Python ユーティリティ デモ")
     print("=" * 50)
 
